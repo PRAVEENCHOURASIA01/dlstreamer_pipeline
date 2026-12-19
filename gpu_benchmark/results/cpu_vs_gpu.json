@@ -1,0 +1,620 @@
+{
+ "meta": {
+  "model": "SSDLite320 MobileNetV3-Large (COCO, torchvision)",
+  "streams": 6,
+  "videos": [
+   "video1.mp4",
+   "video2.mp4",
+   "video3.mp4",
+   "video4.mp4"
+  ],
+  "torch": "2.15.0",
+  "torchvision": "0.29.2",
+  "machine": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "gpu": "mps",
+  "seconds_per_point": 5.0
+ },
+ "runs": [
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 1,
+   "interval": 1,
+   "infer_fps": 13.5,
+   "total_fps": 13.5,
+   "per_stream_fps": 2.2,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 1,
+   "interval": 2,
+   "infer_fps": 13.5,
+   "total_fps": 27.0,
+   "per_stream_fps": 4.5,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 1,
+   "interval": 3,
+   "infer_fps": 13.5,
+   "total_fps": 40.5,
+   "per_stream_fps": 6.7,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 2,
+   "interval": 1,
+   "infer_fps": 19.9,
+   "total_fps": 19.9,
+   "per_stream_fps": 3.3,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 2,
+   "interval": 2,
+   "infer_fps": 19.9,
+   "total_fps": 39.7,
+   "per_stream_fps": 6.6,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 2,
+   "interval": 3,
+   "infer_fps": 19.9,
+   "total_fps": 59.6,
+   "per_stream_fps": 9.9,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 4,
+   "interval": 1,
+   "infer_fps": 41.6,
+   "total_fps": 41.6,
+   "per_stream_fps": 6.9,
+   "persons_per_frame": 0.33
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 4,
+   "interval": 2,
+   "infer_fps": 41.6,
+   "total_fps": 83.1,
+   "per_stream_fps": 13.9,
+   "persons_per_frame": 0.33
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 4,
+   "interval": 3,
+   "infer_fps": 41.6,
+   "total_fps": 124.7,
+   "per_stream_fps": 20.8,
+   "persons_per_frame": 0.33
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 8,
+   "interval": 1,
+   "infer_fps": 40.8,
+   "total_fps": 40.8,
+   "per_stream_fps": 6.8,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 8,
+   "interval": 2,
+   "infer_fps": 40.8,
+   "total_fps": 81.7,
+   "per_stream_fps": 13.6,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 8,
+   "interval": 3,
+   "infer_fps": 40.8,
+   "total_fps": 122.5,
+   "per_stream_fps": 20.4,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 16,
+   "interval": 1,
+   "infer_fps": 12.5,
+   "total_fps": 12.5,
+   "per_stream_fps": 2.1,
+   "persons_per_frame": 0.3
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 16,
+   "interval": 2,
+   "infer_fps": 12.5,
+   "total_fps": 24.9,
+   "per_stream_fps": 4.2,
+   "persons_per_frame": 0.3
+  },
+  {
+   "postprocess": "person",
+   "device": "cpu",
+   "batch": 16,
+   "interval": 3,
+   "infer_fps": 12.5,
+   "total_fps": 37.4,
+   "per_stream_fps": 6.2,
+   "persons_per_frame": 0.3
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 1,
+   "interval": 1,
+   "infer_fps": 40.9,
+   "total_fps": 40.9,
+   "per_stream_fps": 6.8,
+   "persons_per_frame": 0.33
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 1,
+   "interval": 2,
+   "infer_fps": 40.9,
+   "total_fps": 81.7,
+   "per_stream_fps": 13.6,
+   "persons_per_frame": 0.33
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 1,
+   "interval": 3,
+   "infer_fps": 40.9,
+   "total_fps": 122.6,
+   "per_stream_fps": 20.4,
+   "persons_per_frame": 0.33
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 2,
+   "interval": 1,
+   "infer_fps": 65.9,
+   "total_fps": 65.9,
+   "per_stream_fps": 11.0,
+   "persons_per_frame": 0.3
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 2,
+   "interval": 2,
+   "infer_fps": 65.9,
+   "total_fps": 131.8,
+   "per_stream_fps": 22.0,
+   "persons_per_frame": 0.3
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 2,
+   "interval": 3,
+   "infer_fps": 65.9,
+   "total_fps": 197.6,
+   "per_stream_fps": 32.9,
+   "persons_per_frame": 0.3
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 4,
+   "interval": 1,
+   "infer_fps": 95.0,
+   "total_fps": 95.0,
+   "per_stream_fps": 15.8,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 4,
+   "interval": 2,
+   "infer_fps": 95.0,
+   "total_fps": 190.1,
+   "per_stream_fps": 31.7,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 4,
+   "interval": 3,
+   "infer_fps": 95.0,
+   "total_fps": 285.1,
+   "per_stream_fps": 47.5,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 8,
+   "interval": 1,
+   "infer_fps": 162.3,
+   "total_fps": 162.3,
+   "per_stream_fps": 27.1,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 8,
+   "interval": 2,
+   "infer_fps": 162.3,
+   "total_fps": 324.7,
+   "per_stream_fps": 54.1,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 8,
+   "interval": 3,
+   "infer_fps": 162.3,
+   "total_fps": 487.0,
+   "per_stream_fps": 81.2,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 16,
+   "interval": 1,
+   "infer_fps": 184.3,
+   "total_fps": 184.3,
+   "per_stream_fps": 30.7,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 16,
+   "interval": 2,
+   "infer_fps": 184.3,
+   "total_fps": 368.7,
+   "per_stream_fps": 61.4,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "person",
+   "device": "mps",
+   "batch": 16,
+   "interval": 3,
+   "infer_fps": 184.3,
+   "total_fps": 553.0,
+   "per_stream_fps": 92.2,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 1,
+   "interval": 1,
+   "infer_fps": 10.0,
+   "total_fps": 10.0,
+   "per_stream_fps": 1.7,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 1,
+   "interval": 2,
+   "infer_fps": 10.0,
+   "total_fps": 19.9,
+   "per_stream_fps": 3.3,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 1,
+   "interval": 3,
+   "infer_fps": 10.0,
+   "total_fps": 29.9,
+   "per_stream_fps": 5.0,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 2,
+   "interval": 1,
+   "infer_fps": 10.9,
+   "total_fps": 10.9,
+   "per_stream_fps": 1.8,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 2,
+   "interval": 2,
+   "infer_fps": 10.9,
+   "total_fps": 21.7,
+   "per_stream_fps": 3.6,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 2,
+   "interval": 3,
+   "infer_fps": 10.9,
+   "total_fps": 32.6,
+   "per_stream_fps": 5.4,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 4,
+   "interval": 1,
+   "infer_fps": 6.2,
+   "total_fps": 6.2,
+   "per_stream_fps": 1.0,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 4,
+   "interval": 2,
+   "infer_fps": 6.2,
+   "total_fps": 12.4,
+   "per_stream_fps": 2.1,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 4,
+   "interval": 3,
+   "infer_fps": 6.2,
+   "total_fps": 18.6,
+   "per_stream_fps": 3.1,
+   "persons_per_frame": 0.34
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 8,
+   "interval": 1,
+   "infer_fps": 4.0,
+   "total_fps": 4.0,
+   "per_stream_fps": 0.7,
+   "persons_per_frame": 0.31
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 8,
+   "interval": 2,
+   "infer_fps": 4.0,
+   "total_fps": 8.1,
+   "per_stream_fps": 1.3,
+   "persons_per_frame": 0.31
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 8,
+   "interval": 3,
+   "infer_fps": 4.0,
+   "total_fps": 12.1,
+   "per_stream_fps": 2.0,
+   "persons_per_frame": 0.31
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 16,
+   "interval": 1,
+   "infer_fps": 8.0,
+   "total_fps": 8.0,
+   "per_stream_fps": 1.3,
+   "persons_per_frame": 0.31
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 16,
+   "interval": 2,
+   "infer_fps": 8.0,
+   "total_fps": 16.1,
+   "per_stream_fps": 2.7,
+   "persons_per_frame": 0.31
+  },
+  {
+   "postprocess": "generic",
+   "device": "cpu",
+   "batch": 16,
+   "interval": 3,
+   "infer_fps": 8.0,
+   "total_fps": 24.1,
+   "per_stream_fps": 4.0,
+   "persons_per_frame": 0.31
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 1,
+   "interval": 1,
+   "infer_fps": 12.9,
+   "total_fps": 12.9,
+   "per_stream_fps": 2.2,
+   "persons_per_frame": 0.35
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 1,
+   "interval": 2,
+   "infer_fps": 12.9,
+   "total_fps": 25.9,
+   "per_stream_fps": 4.3,
+   "persons_per_frame": 0.35
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 1,
+   "interval": 3,
+   "infer_fps": 12.9,
+   "total_fps": 38.8,
+   "per_stream_fps": 6.5,
+   "persons_per_frame": 0.35
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 2,
+   "interval": 1,
+   "infer_fps": 15.2,
+   "total_fps": 15.2,
+   "per_stream_fps": 2.5,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 2,
+   "interval": 2,
+   "infer_fps": 15.2,
+   "total_fps": 30.4,
+   "per_stream_fps": 5.1,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 2,
+   "interval": 3,
+   "infer_fps": 15.2,
+   "total_fps": 45.6,
+   "per_stream_fps": 7.6,
+   "persons_per_frame": 0.32
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 4,
+   "interval": 1,
+   "infer_fps": 17.6,
+   "total_fps": 17.6,
+   "per_stream_fps": 2.9,
+   "persons_per_frame": 0.33
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 4,
+   "interval": 2,
+   "infer_fps": 17.6,
+   "total_fps": 35.1,
+   "per_stream_fps": 5.9,
+   "persons_per_frame": 0.33
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 4,
+   "interval": 3,
+   "infer_fps": 17.6,
+   "total_fps": 52.7,
+   "per_stream_fps": 8.8,
+   "persons_per_frame": 0.33
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 8,
+   "interval": 1,
+   "infer_fps": 17.2,
+   "total_fps": 17.2,
+   "per_stream_fps": 2.9,
+   "persons_per_frame": 0.3
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 8,
+   "interval": 2,
+   "infer_fps": 17.2,
+   "total_fps": 34.4,
+   "per_stream_fps": 5.7,
+   "persons_per_frame": 0.3
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 8,
+   "interval": 3,
+   "infer_fps": 17.2,
+   "total_fps": 51.6,
+   "per_stream_fps": 8.6,
+   "persons_per_frame": 0.3
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 16,
+   "interval": 1,
+   "infer_fps": 16.8,
+   "total_fps": 16.8,
+   "per_stream_fps": 2.8,
+   "persons_per_frame": 0.31
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 16,
+   "interval": 2,
+   "infer_fps": 16.8,
+   "total_fps": 33.6,
+   "per_stream_fps": 5.6,
+   "persons_per_frame": 0.31
+  },
+  {
+   "postprocess": "generic",
+   "device": "mps",
+   "batch": 16,
+   "interval": 3,
+   "infer_fps": 16.8,
+   "total_fps": 50.4,
+   "per_stream_fps": 8.4,
+   "persons_per_frame": 0.31
+  }
+ ]
+}

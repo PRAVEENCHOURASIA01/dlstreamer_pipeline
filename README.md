@@ -50,6 +50,14 @@ Resource usage charts (CPU, Memory)
 Focus
 Note: This project specifically benchmarks CPU performance only — no GPU or VPU results are included.
 
+## CPU vs GPU follow-up
+
+[`gpu_benchmark/`](gpu_benchmark/) runs the same kind of 6-stream test with an open person detector
+(SSDLite MobileNetV3) on **CPU vs GPU**, sweeping batch size and inference interval.
+On an Apple M5 the GPU is **4.4× faster** (184 vs 42 FPS) and keeps all 6 streams at ~30 FPS
+with detection on every frame. Moving post-processing onto the GPU gave a 10.5× speed-up there.
+See [gpu_benchmark/README.md](gpu_benchmark/README.md).
+
 
 
 
