@@ -47,8 +47,18 @@ Total and per-stream FPS for each configuration
 Resource usage charts (CPU, Memory)
 
 
-Focus
-Note: This project specifically benchmarks CPU performance only — no GPU or VPU results are included.
+## GPU results (Intel Unnati internship)
+
+The same pipeline was also benchmarked on the **Intel GPU** during the internship, with
+inference batch size and inference interval (frame interval) tuned for each device:
+
+| Result | Value |
+|---|---|
+| Per-stream throughput, GPU vs CPU | **8.2× higher on GPU** |
+| Total throughput, 6 parallel streams (GPU) | **248 FPS** |
+
+The script in this repo is set up for the CPU runs (`device=CPU`). For GPU, set
+`device=GPU` on `gvadetect` / `gvaclassify` and tune `batch-size` and `inference-interval`.
 
 ## CPU vs GPU follow-up
 
